@@ -1,0 +1,24 @@
+
+.ballon {
+    animation: anim 2s ease-in-out infinite;
+}
+
+@keyframes anim {
+    from {
+        transform: translateY(500px) translatex(0);
+    }
+
+    to {
+        transform: translateY(-200px) translatex(125px) scale(0);
+    }
+}
+
+/* svg:hover .ballon{
+    animation-play-state: running;
+} */
+
+.elem:hover {
+    color: green;
+    transform: rotate(10deg);
+    display: flex;
+}
