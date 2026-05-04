@@ -98,7 +98,7 @@ btn.addEventListener('click', function (event) {
     event.preventDefault();//отменяем поведение по умолчанию(обновление странички)
     //console.log("Далеко на западе есть земля, прекрасная земля. Имя ей - Винланд.")
     const body = document.querySelector('body');
-    if(body.style.background == 'darkblue')
+    if (body.style.background == 'darkblue')
         body.style.background = 'red'
     else
         body.style.background = 'darkblue'
@@ -107,3 +107,11 @@ btn.addEventListener('click', function (event) {
     console.log(pass);
 
 });
+
+/* 10 - удаление тегов */
+//"Живая" коллекция
+const texts = document.querySelector('.content').childNodes();
+console.log(texts);
+const p1 = document.querySelector('p'); //выбираю первый параграф в документе
+p1.outerHTML = ""; //удаляем тег
+console.log(paragraphs);
